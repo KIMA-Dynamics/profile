@@ -9,8 +9,7 @@
 
 Robotics Engineering
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-KIMA%20Dynamics-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([(https://www.linkedin.com/company/kima-dynamics/about/)])
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-KIMA%20Dynamics-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/kima-dynamics/about/)
 </div>
 
 ---
